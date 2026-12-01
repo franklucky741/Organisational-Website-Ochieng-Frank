@@ -1,71 +1,86 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Community Forward | Organisation</title>
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Ochieng Frank's mid-semester exam profile, photos and contact details.">
+  <title>Ochieng Frank | Mid-Semester Exam</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site-header"><div class="container nav-wrap">
-<a class="brand" href="#home"><span class="brand-mark">OF</span><span class="brand-name" id="headerName">OCHIENG FRANK -26/BSE/BU/R/0002</span></a>
-<button class="menu-button" id="menuButton" aria-label="Open navigation"><span></span><span></span><span></span></button>
-<nav class="nav-links" id="navLinks"><a href="#about">About</a><a href="#work">Our Work</a><a href="#impact">Impact</a><a href="#contact">Contact</a>
-<button class="edit-button" id="editButton" type="button">Edit information</button></nav>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="container hero-grid">
-<div class="hero-copy"><p class="eyebrow"><span></span> Working for lasting change</p>
-<h1 id="heroTitle">Together, we build a brighter future.</h1>
-<p class="hero-lead" id="heroIntro">We bring people and opportunities together to create stronger, healthier and more hopeful communities.</p>
-<div class="hero-actions"><a class="button button-primary" href="#work">Discover our work →</a><a class="text-link" href="#contact">Get involved ↗</a></div></div>
-<div class="hero-visual"><div class="shape shape-one"></div><div class="shape shape-two"></div>
-<div class="photo-frame" id="photoSlideshow" role="region" aria-roledescription="carousel" aria-label="Featured photos">
-<img id="heroImage" src="IMG-20251228-WA0076.jpg" alt="Community members working together">
-<div class="slideshow-controls"><button class="slide-button" id="previousSlide" type="button" aria-label="Previous photo">←</button><span id="slideStatus" aria-live="polite" aria-atomic="true">1 / 2</span><button class="slide-button" id="nextSlide" type="button" aria-label="Next photo">→</button></div>
-</div>
-<div class="impact-card"><strong id="heroStat">25+</strong><span id="heroStatLabel">community projects</span></div></div>
-</div></section>
-<section class="about section" id="about"><div class="container about-grid">
-<div><p class="section-kicker">Who we are</p><h2>People-powered.<br><em>Purpose-led.</em></h2></div>
-<div class="about-copy"><p class="lead" id="aboutLead">We are a community-led organisation creating practical solutions where they matter most.</p>
-<p id="aboutText">Our work is rooted in dignity, partnership and local knowledge.</p><a class="text-link dark" href="#contact">Learn about us →</a></div>
-</div></section>
-<section class="work section" id="work"><div class="container"><div class="section-heading">
-<div><p class="section-kicker">What we do</p><h2>Turning care into <em>action.</em></h2></div>
-<p>Our programmes respond to real needs and create opportunities for everyone to thrive.</p></div>
-<div class="card-grid"><article class="program-card"><span class="card-number">01</span><div class="card-icon">⌂</div><h3>Community Development</h3><p>Supporting local initiatives that strengthen families and neighbourhoods.</p></article>
-<article class="program-card"><span class="card-number">02</span><div class="card-icon">✓</div><h3>Health &amp; Wellbeing</h3><p>Making essential care, education and support more accessible to all.</p></article>
-<article class="program-card"><span class="card-number">03</span><div class="card-icon">▥</div><h3>Education &amp; Skills</h3><p>Opening pathways to learning, employment and lifelong opportunity.</p></article></div>
-</div></section>
-<section class="impact section" id="impact"><div class="container impact-grid">
-<div class="impact-image"><img src="IMG-20251228-WA0076.jpg" alt="Organisation community work"></div>
-<div class="impact-content"><p class="section-kicker light">Our impact</p><h2>Small actions.<br><em>Real change.</em></h2>
-<div class="stats"><div><strong id="statOne">1,200+</strong><span id="statOneLabel">people reached</span></div>
-<div><strong id="statTwo">18</strong><span id="statTwoLabel">partner organisations</span></div>
-<div><strong id="statThree">8</strong><span id="statThreeLabel">active programmes</span></div></div></div>
-</div></section>
-<section class="contact section" id="contact"><div class="container contact-grid"><div><p class="section-kicker">Contact us</p><h2>Let’s create change <em>together.</em></h2></div>
-<div class="contact-details"><p><span>Email</span><a id="contactEmail" href="mailto:hello@communityforward.org">hello@communityforward.org</a></p>
-<p><span>Phone</span><a id="contactPhone" href="tel:+00000000000">+00 000 000 000</a></p>
-<p><span>Address</span><span id="contactAddress">Add your organisation address</span></p></div></div></section>
-</main>
-<footer><div class="container footer-wrap"><a class="brand footer-brand" href="#home"><span class="brand-mark">CF</span><span class="brand-name" id="footerName">Community Forward</span></a>
-<p>© <span id="year"></span> <span id="copyrightName">Community Forward</span>. All rights reserved.</p><a class="github-link" href="https://github.com/franklucky741" target="_blank" rel="noopener noreferrer">GitHub: franklucky741</a><a class="github-link" href="https://github.com/franklucky741/Personal-portfolio-Ochieng-Frank" target="_blank" rel="noopener noreferrer">Personal website</a><a class="back-top" href="#home" aria-label="Back to top">↑</a></div></footer>
-<dialog class="edit-dialog" id="editDialog"><form id="editForm">
-<div class="dialog-heading"><div><p class="section-kicker">Website editor</p><h3>Edit organisation information</h3></div><button class="close-button" id="closeDialog" type="button">×</button></div>
-<div class="form-grid">
-<label>Organisation name<input name="organisation" required></label><label>Hero statistic<input name="heroStat"></label>
-<label>Statistic label<input name="heroStatLabel"></label><label>Hero title<input name="heroTitle" required></label>
-<label class="full">Hero introduction<textarea name="heroIntro" rows="3" required></textarea></label>
-<label class="full">About introduction<textarea name="aboutLead" rows="2" required></textarea></label>
-<label class="full">About text<textarea name="aboutText" rows="3" required></textarea></label>
-<label>People reached<input name="statOne"></label><label>People reached label<input name="statOneLabel"></label>
-<label>Partners<input name="statTwo"></label><label>Partners label<input name="statTwoLabel"></label>
-<label>Active programmes<input name="statThree"></label><label>Programmes label<input name="statThreeLabel"></label>
-<label>Email<input name="email" type="email"></label><label>Phone<input name="phone"></label>
-<label class="full">Address<textarea name="address" rows="2"></textarea></label></div>
-<div class="dialog-actions"><button type="button" class="reset-button" id="resetButton">Reset</button><button type="submit" class="button button-primary">Save information</button></div>
-</form></dialog>
-<script src="script.js"></script>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Ochieng Frank, home">
+      <span class="brand-mark" aria-hidden="true">OF</span>
+      <span>Ochieng Frank</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#profile">Profile</a>
+      <a href="#photos">Photos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="intro-section" id="profile" aria-labelledby="profile-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span></span> PROFILE</p>
+        <h1 id="profile-title">Ochieng <span>Frank</span></h1>
+        <p class="intro-text">A little about me, with my photos and contact details.</p>
+
+        <div class="exam-card">
+          <span class="detail-label">Exam No.</span>
+          <strong>26/SEM/BU/Exam2766</strong>
+        </div>
+
+        <div class="intro-actions">
+          <a class="button button-dark" href="#photos">View my photos <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#contact">Get in touch</a>
+          <a class="text-link website-link" href="https://github.com/franklucky741/Personal-portfolio-Ochieng-Frank" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a>
+          <a class="text-link website-link" href="https://franklucky741.github.io/Personal-portfolio-Ochieng-Frank/" target="_blank" rel="noopener noreferrer">Open Mid-Sem Exam page <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="photo-gallery" id="photos" aria-label="Photos of Ochieng Frank">
+        <figure class="photo photo-main">
+          <img src="IMG-20260919-WA0009.jpg" alt="Ochieng Frank wearing a suit outdoors">
+          <figcaption>Ochieng Frank</figcaption>
+        </figure>
+        <figure class="photo photo-secondary">
+          <img src="IMG-20251228-WA0076.jpg" alt="Ochieng Frank outdoors in a black T-shirt">
+          <figcaption>Another moment</figcaption>
+        </figure>
+        <span class="gallery-stamp" aria-hidden="true">OF</span>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-heading">
+        <p class="eyebrow"><span></span> Say hello</p>
+        <h2 id="contact-title">Contact <em>me.</em></h2>
+      </div>
+      <div class="contact-list">
+        <div class="contact-item">
+          <span class="detail-label">Email</span>
+          <a href="mailto:franklucky741@gmail.com">franklucky741@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="detail-label">Phone</span>
+          <a href="tel:0741753108">0741753108</a>
+        </div>
+        <div class="contact-item">
+          <span class="detail-label">Exam No.</span>
+          <p>26/SEM/BU/Exam2766</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-name" href="#home">Ochieng Frank</a>
+    <p>© <span id="year"></span> Ochieng Frank</p>
+    <p class="credit">Designed by <strong>Ochieng Frank</strong></p>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>

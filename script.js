@@ -98,5 +98,30 @@ navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", ()
   menuButton.setAttribute("aria-expanded", "false");
 }));
 
+const slides = [
+  { src: "IMG-20251228-WA0076.jpg", alt: "Community members working together" },
+  { src: "IMG-20260919-WA0009.jpg", alt: "Ochieng Frank standing outdoors in a suit" }
+];
+const slideshow = document.getElementById("photoSlideshow");
+const heroImage = document.getElementById("heroImage");
+const slideStatus = document.getElementById("slideStatus");
+let currentSlide = 0;
+
+function showSlide(index) {
+  currentSlide = (index + slides.length) % slides.length;
+  heroImage.src = slides[currentSlide].src;
+  heroImage.alt = slides[currentSlide].alt;
+  slideStatus.textContent = `${currentSlide + 1} / ${slides.length}`;
+}
+
+document.getElementById("previousSlide").addEventListener("click", () => showSlide(currentSlide - 1));
+document.getElementById("nextSlide").addEventListener("click", () => showSlide(currentSlide + 1));
+
+window.setInterval(() => {
+  if (!document.hidden && !slideshow.matches(":hover") && !slideshow.contains(document.activeElement)) {
+    showSlide(currentSlide + 1);
+  }
+}, 5000);
+
 document.getElementById("year").textContent = new Date().getFullYear();
 render();

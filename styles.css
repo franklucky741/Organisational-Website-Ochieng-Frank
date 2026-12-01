@@ -47,6 +47,11 @@ h1 em, h2 em { color:var(--coral); font-style:italic; font-family:Georgia, serif
 .hero-visual { height:596px; position:relative; }
 .photo-frame { position:absolute; width:390px; height:520px; right:15px; bottom:0; border-radius: 190px 190px 10px 10px; overflow:hidden; z-index:2; }
 .photo-frame img { width:100%; height:100%; object-fit:cover; object-position:center 28%; }
+.slideshow-controls { position:absolute; z-index:3; left:50%; bottom:16px; transform:translateX(-50%); display:flex; align-items:center; gap:14px; padding:7px 10px; border-radius:999px; background:rgba(16,42,36,.78); color:white; }
+.slide-button { display:grid; place-items:center; width:34px; height:34px; border:1px solid rgba(255,255,255,.55); border-radius:50%; background:transparent; color:white; cursor:pointer; font-size:19px; line-height:1; }
+.slide-button:hover, .slide-button:focus-visible { background:white; color:var(--ink); }
+.slide-button:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+#slideStatus { min-width:34px; text-align:center; font-size:12px; font-variant-numeric:tabular-nums; }
 .shape { position:absolute; border-radius:50%; }
 .shape-one { width:210px; height:210px; background:var(--gold); left:-25px; top:35px; opacity:.92; }
 .shape-two { width:260px; height:260px; background:var(--mint); right:-115px; bottom:-40px; }
